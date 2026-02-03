@@ -1,0 +1,16 @@
+﻿Analyzing flutter_app...                                        
+
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:46:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:54:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:57:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:61:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:65:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:76:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:78:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:82:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:96:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\providers\auth_provider.dart:101:7 - avoid_print
+warning - Unused import: 'package:intl/intl.dart' - lib\screens\admin\reports_screen.dart:4:8 - unused_import
+warning - Unused import: '../../providers/auth_provider.dart' - lib\screens\user\home_screen.dart:3:8 - unused_import
+warning - Unused import: 'my_bookings_screen.dart' - lib\screens\user\home_screen.dart:6:8 - unused_import
+
